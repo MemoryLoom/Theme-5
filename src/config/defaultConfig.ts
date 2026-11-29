@@ -218,8 +218,8 @@ export const defaultConfig: SiteConfig = {
   },
   footer: {
     message: 'With prayers at the lotus feet of Sree Guruvayurappan,',
-    creatorName: '',
-    creatorUrl: '',
+    creatorName: '@memory_loom.in',
+    creatorUrl: 'https://www.instagram.com/memory_loom.in/',
     socials: [],
   },
   theme: {

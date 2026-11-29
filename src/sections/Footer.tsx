@@ -67,6 +67,17 @@ export function Footer() {
               {f.socials.map((s) => { const I = ICONS[s.kind] ?? IGlobe; return <a key={s.kind + s.url} className="social" href={s.url} target="_blank" rel="noopener noreferrer" aria-label={s.kind}><I /></a> })}
             </div>
           )}
+          <p className="mt-2 text-[12px] tracking-[.06em] text-[#EADBC0]/80">
+            Need an invitation website like this? DM{' '}
+            <a
+              href={f.creatorUrl || 'https://www.instagram.com/memory_loom.in/'}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-[#f4d58a] underline decoration-[#f4d58a]/45 underline-offset-4 transition-colors hover:text-[#FFF8E8]"
+            >
+              {f.creatorName || '@memory_loom.in'}
+            </a>
+          </p>
         </Reveal>
       </div>
     </footer>

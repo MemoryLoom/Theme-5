@@ -29,6 +29,7 @@ function useThemeVars() {
 }
 
 function MonoBadge() {
+  
   const { mono } = useCouple()
   const [show, setShow] = useState(false)
   useEffect(() => {
