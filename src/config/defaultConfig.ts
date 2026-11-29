@@ -113,7 +113,7 @@ export const defaultConfig: SiteConfig = {
   },
   gallery: {
     eyebrow: 'Sacred Moments',
-    title: 'Guruvayoor *Sannidhi*',
+    title: 'A gallery of *light & memory*',
     lede: 'Sreekovil copper roofs, the golden Swarna Kodimaram, Deepastambham lamplight, and sacred thulasi garlands.',
     photos: [
       { src: bgHeroHd, alt: 'Guruvayoor Sri Krishna Temple East Nada Gopuram, Swarna Kodimaram and glowing Deepastambham lamps at dusk', caption: 'East Nada Sannidhi — Swarna Kodimaram & glowing Deepastambham at dusk', credit: 'Guruvayoor Archive' },
