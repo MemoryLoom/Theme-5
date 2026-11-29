@@ -1,6 +1,6 @@
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion'
 import { lazy, Suspense, useEffect, useState } from 'react'
-import { useCouple, useSite } from './context/SiteContext'
+import { useSite } from './context/SiteContext'
 import { useMusic } from './music/MusicContext'
 import { MusicControl } from './music/MusicControl'
 import { Landing } from './sections/Landing'
@@ -26,26 +26,6 @@ function useThemeVars() {
     document.querySelector('meta[name="description"]')?.setAttribute('content', config.meta.description)
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', config.theme.brown)
   }, [config.theme, config.meta])
-}
-
-function MonoBadge() {
-  
-  const { mono } = useCouple()
-  const [show, setShow] = useState(false)
-  useEffect(() => {
-    const on = () => setShow(window.scrollY > window.innerHeight * 0.85)
-    on(); window.addEventListener('scroll', on, { passive: true }); return () => window.removeEventListener('scroll', on)
-  }, [])
-  return (
-    <AnimatePresence>
-      {show && (
-        <motion.a href="#top" className="mono-badge" aria-label="Back to top"
-          initial={{ opacity: 0, y: -12, scale: 0.8 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: -12, scale: 0.8 }} transition={{ duration: 0.4 }}>
-          {mono[0]}<span className="mx-px text-[11px] text-kasavu">&amp;</span>{mono[1]}
-        </motion.a>
-      )}
-    </AnimatePresence>
-  )
 }
 
 function ScrollProgress() {
@@ -87,7 +67,6 @@ export default function App() {
 
       {landingGone && (
         <>
-          <MonoBadge />
           <ScrollProgress />
           <MusicControl />
         </>
