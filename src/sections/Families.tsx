@@ -72,8 +72,15 @@ export function Families() {
 
       <div className="section-inner relative z-10">
         <SectionHeading eyebrow={config.families.eyebrow} title={config.families.title} lede={config.families.lede} />
-        <div className="relative mx-auto grid max-w-[500px] grid-cols-1 gap-8 md:max-w-[1000px] md:grid-cols-2 md:gap-10">
+        <div className="relative mx-auto grid max-w-[500px] grid-cols-1 gap-6 md:max-w-[1000px] md:grid-cols-2 md:gap-10">
           <ProfileCard p={first} from="left" onPhoto={() => setLb(0)} />
+          <div className="flex items-center justify-center gap-4 py-1 md:hidden" aria-hidden="true">
+            <span className="h-px w-16 bg-gold/45" />
+            <span className="flex h-12 w-12 items-center justify-center rounded-full border border-kasavu bg-bg text-maroon shadow-md">
+              <Nilavilakku className="h-7 w-5 text-gold" flames={3} />
+            </span>
+            <span className="h-px w-16 bg-gold/45" />
+          </div>
           <Reveal className="serif pointer-events-none absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 md:block" scale={0.7} dir="none" delay={0.25}>
             <span className="flex h-16 w-16 flex-col items-center justify-center rounded-full border-2 border-kasavu bg-bg text-maroon shadow-lg">
               <Nilavilakku className="h-9 w-6 text-gold" flames={3} />
