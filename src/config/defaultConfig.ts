@@ -1,9 +1,9 @@
 import type { SiteConfig } from './types'
 import mangalam from '../assets/music/mangalam.mp3'
 import sandhya from '../assets/music/sandhya.mp3'
-// Authentic Guruvayoor Sri Krishna Temple & Kerala Hindu wedding photography
-import bgHero from '../assets/photos/bg-hero.webp'
-import bgLanding from '../assets/photos/bg-landing.webp'
+// Authentic High-Definition Guruvayoor Sri Krishna Temple & Kerala Hindu wedding photography
+import bgHeroHd from '../assets/photos/guruvayoor-hero-hd.jpg'
+import bgLandingHd from '../assets/photos/guruvayoor-landing-hd.jpg'
 import bgFooter from '../assets/photos/bg-footer.webp'
 import decoJasmine from '../assets/photos/deco-jasmine.webp'
 import pStory from '../assets/photos/story.webp'
@@ -19,7 +19,7 @@ import guruvayoorSreekovil from '../assets/photos/guruvayoor-sreekovil.jpg'
 import guruvayoorKrishnanattam from '../assets/photos/guruvayoor-krishnanattam.jpg'
 
 /** Bump when the template's content model changes; older saved configs are then ignored. */
-export const CONFIG_VERSION = 8
+export const CONFIG_VERSION = 9
 
 /**
  * GURUVAYOOR SRI KRISHNA TEMPLE WEDDING THEME — authentic Guruvayoor temple imagery,
@@ -33,7 +33,7 @@ export const defaultConfig: SiteConfig = {
     language: 'en',
   },
   backdrops: {
-    landing: bgLanding,
+    landing: bgLandingHd,
     invitation: guruvayoorTopview,
     countdown: guruvayoorSreekovil,
     events: guruvayoorEastnada,
@@ -45,7 +45,7 @@ export const defaultConfig: SiteConfig = {
     blessingMl: 'ഓം നമോ ഭഗവതേ വാസുദേവായ · ശ്രീ ഗുരുവായൂരപ്പൻ തുണ',
     tagline: 'Before the sacred Deepastambham and golden Kodimaram of Bhooloka Vaikuntam, two souls unite as one.',
     venueLine: 'Sree Guruvayurappan Temple · East Nada, Guruvayoor',
-    image: bgHero,
+    image: bgHeroHd,
   },
   invitation: {
     eyebrow: 'Sacred Invitation',
@@ -116,9 +116,9 @@ export const defaultConfig: SiteConfig = {
     title: 'Guruvayoor *Sannidhi*',
     lede: 'Sreekovil copper roofs, the golden Swarna Kodimaram, Deepastambham lamplight, and sacred thulasi garlands.',
     photos: [
+      { src: bgHeroHd, alt: 'Guruvayoor Sri Krishna Temple East Nada Gopuram, Swarna Kodimaram and glowing Deepastambham lamps at dusk', caption: 'East Nada Sannidhi — Swarna Kodimaram & glowing Deepastambham at dusk', credit: 'Guruvayoor Archive' },
       { src: guruvayoorTopview, alt: 'Guruvayoor Sri Krishna Temple Sreekovil copper roof and golden Swarna Kodimaram flagstaff', caption: 'Sree Guruvayurappan Sreekovil & Swarna Kodimaram', credit: 'Wikimedia Commons' },
       { src: guruvayoorEastnada, alt: 'East Nada Gopuram and copper-roofed Nalambalam of Guruvayoor Sri Krishna Temple', caption: 'East Nada Gopuram — Guruvayoor Sri Krishna Temple', credit: 'Wikimedia Commons' },
-      { src: guruvayoorSreekovil, alt: 'Guruvayoor Temple illuminated at night with Sudarshana Chakra lights reflecting in Rudratheertham pond', caption: 'Deeparadhana lights reflecting in Rudratheertham Pond', credit: 'Wikimedia Commons' },
       { src: gFamily, alt: 'Tying the sacred thali at the Guruvayoor East Nada Kalyana Mandapam surrounded by family', caption: 'Mangalya Dharanam — tying the sacred thali at the Mandapam', credit: 'shades_by_43' },
       { src: gWalk, alt: 'Bride and groom in traditional Kerala kasavu and silk with sacred thulasi garlands', caption: 'Pradakshinam in fragrant thulasi garlands after the Muhurtham', credit: 'arununnikrishnan' },
       { src: guruvayoorKrishnanattam, alt: 'Traditional Krishnanattam performance before a lit brass Nilavilakku at Guruvayoor Temple', caption: 'Sacred Krishnanattam offering before the temple Nilavilakku', credit: 'Wikimedia Commons' },

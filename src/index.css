@@ -182,8 +182,8 @@
 /* ───────── landing ───────── */
 .landing { position: fixed; inset: 0; z-index: 1000; overflow: hidden; cursor: pointer; background: var(--p-brown); display: grid; place-items: center; }
 .landing-bg { position: absolute; inset: 0; }
-.landing-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .38; filter: saturate(.9); }
-.landing-bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 70% at 50% 50%, color-mix(in srgb, var(--p-brown) 55%, transparent), color-mix(in srgb, var(--p-brown) 92%, transparent)); }
+.landing-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .72; filter: contrast(1.04) saturate(1.06); }
+.landing-bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(90% 75% at 50% 50%, color-mix(in srgb, var(--p-brown) 35%, transparent), color-mix(in srgb, var(--p-brown) 82%, transparent)); }
 .envelope { position: relative; width: min(84vw, 440px); aspect-ratio: 1.42; }
 .env-back { position: absolute; inset: 0; border-radius: 6px; background: linear-gradient(160deg, #fbf1dc, #ecdcb8); box-shadow: 0 60px 90px -40px rgba(0, 0, 0, .9), 0 0 0 1px color-mix(in srgb, var(--p-gold) 60%, transparent); }
 .env-card { position: absolute; left: 6%; right: 6%; top: 8%; height: 84%; border-radius: 4px; background: var(--p-ivory); box-shadow: 0 2px 10px rgba(0, 0, 0, .12), inset 0 0 0 5px var(--p-ivory), inset 0 0 0 6px var(--p-gold), inset 0 0 0 9px var(--p-ivory), inset 0 0 0 12px var(--p-gold); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--p-brown); }
@@ -202,20 +202,20 @@
 
 /* ───────── hero ───────── */
 .hero { position: relative; min-height: 100svh; display: grid; justify-items: center; align-content: center; overflow: hidden; text-align: center; padding: clamp(110px, 18vh, 175px) 20px clamp(105px, 15vh, 145px); isolation: isolate; }
-.hero-glow { position: absolute; left: 50%; top: 46%; width: min(1100px, 160vw); aspect-ratio: 1; translate: -50% -50%; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--gold) 16%, transparent), color-mix(in srgb, var(--gold) 4%, transparent) 55%, transparent); }
+.hero-glow { position: absolute; left: 50%; top: 46%; width: min(1100px, 160vw); aspect-ratio: 1; translate: -50% -50%; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--gold) 18%, transparent), color-mix(in srgb, var(--gold) 4%, transparent) 55%, transparent); }
 .hero-photo { position: absolute; inset: -6% 0; z-index: -3; }
-.hero-photo img { object-position: 50% 45%; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; filter: contrast(1.06) saturate(1.08); }
 .hero-shade { position: absolute; inset: 0; z-index: -2; pointer-events: none;
-  background: radial-gradient(ellipse 75% 65% at 50% 48%, color-mix(in srgb, var(--bg) 68%, transparent), color-mix(in srgb, var(--bg) 82%, transparent) 75%),
-              linear-gradient(180deg, color-mix(in srgb, var(--bg) 65%, transparent) 0%, color-mix(in srgb, var(--bg) 35%, transparent) 45%, var(--bg) 100%); }
+  background: radial-gradient(ellipse 72% 62% at 50% 48%, color-mix(in srgb, var(--bg) 38%, transparent), color-mix(in srgb, var(--bg) 68%, transparent) 78%),
+              linear-gradient(180deg, color-mix(in srgb, var(--bg) 52%, transparent) 0%, color-mix(in srgb, var(--bg) 22%, transparent) 42%, color-mix(in srgb, var(--bg) 42%, transparent) 78%, var(--bg) 100%); }
 .hero { --tw: min(620px, 94vw, 64vh); --roof-top: clamp(16px, 3.5vh, 44px); }
-.hero-roof { position: absolute; left: 50%; top: var(--roof-top); width: var(--tw); translate: -50% 0; color: var(--p-gold); opacity: .38; pointer-events: none; z-index: -1; }
+.hero-roof { position: absolute; left: 50%; top: var(--roof-top); width: var(--tw); translate: -50% 0; color: var(--p-gold); opacity: .34; pointer-events: none; z-index: -1; }
 .hero-pillars { position: absolute; left: 50%; translate: -50% 0; width: min(92vw, 760px); top: calc(var(--roof-top) + var(--tw) * .58); bottom: 15px; transform-origin: top; border-left: 1px solid color-mix(in srgb, var(--p-gold) 38%, transparent); border-right: 1px solid color-mix(in srgb, var(--p-gold) 38%, transparent); pointer-events: none; z-index: -1; }
 .hero-pillars::before, .hero-pillars::after { content: ''; position: absolute; top: 0; bottom: 0; width: 1px; background: color-mix(in srgb, var(--p-gold) 22%, transparent); }
 .hero-pillars::before { left: 4%; } .hero-pillars::after { right: 4%; }
-.hero-names { font-family: var(--font-serif); font-weight: 300; color: var(--ivory); line-height: .98; letter-spacing: -.02em; font-size: clamp(54px, min(14.5vw, 10.5vh), 118px); }
-.hero-amp { display: block; font-style: italic; color: var(--p-gold); font-size: .48em; line-height: 1.1; margin: .05em 0; }
-.hero-date { font-family: var(--font-serif); font-weight: 400; font-size: clamp(20px, 4.2vw, 32px); color: var(--champagne); letter-spacing: .12em; }
+.hero-names { font-family: var(--font-serif); font-weight: 300; color: var(--ivory); line-height: .98; letter-spacing: -.02em; font-size: clamp(54px, min(14.5vw, 10.5vh), 118px); text-shadow: 0 4px 24px rgba(15, 8, 4, .85), 0 2px 6px rgba(15, 8, 4, .7); }
+.hero-amp { display: block; font-style: italic; color: var(--p-gold); font-size: .48em; line-height: 1.1; margin: .05em 0; text-shadow: 0 2px 14px rgba(15, 8, 4, .8); }
+.hero-date { font-family: var(--font-serif); font-weight: 400; font-size: clamp(20px, 4.2vw, 32px); color: var(--champagne); letter-spacing: .12em; text-shadow: 0 2px 12px rgba(15, 8, 4, .8); }
 .scroll-cue { position: absolute; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); translate: -50% 0; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 10px; letter-spacing: .34em; text-transform: uppercase; color: var(--kasavu); }
 .scroll-cue i { width: 1px; height: 38px; background: linear-gradient(var(--gold), transparent); transform-origin: top; animation: cue 2.2s var(--ease-io) infinite; }
 @keyframes cue { 0% { transform: scaleY(0); opacity: 1 } 60% { transform: scaleY(1); opacity: 1 } 100% { transform: scaleY(1); opacity: 0 } }
