@@ -7,8 +7,8 @@ import bgLandingHd from '../assets/photos/guruvayoor-landing-hd.jpg'
 import bgFooter from '../assets/photos/bg-footer.webp'
 import decoJasmine from '../assets/photos/deco-jasmine.webp'
 import pStory from '../assets/photos/story.webp'
-import pGroom from '../assets/photos/groom.webp'
-import pBride from '../assets/photos/bride.webp'
+import pGroom from '../assets/photos/groom-hd.jpg'
+import pBride from '../assets/photos/bride-hd.jpg'
 import pThalikettu from '../assets/photos/ev-thalikettu.webp'
 import gWalk from '../assets/photos/g-walk.webp'
 import gFamily from '../assets/photos/g-family.webp'
@@ -19,7 +19,7 @@ import guruvayoorSreekovil from '../assets/photos/guruvayoor-sreekovil.jpg'
 import guruvayoorKrishnanattam from '../assets/photos/guruvayoor-krishnanattam.jpg'
 
 /** Bump when the template's content model changes; older saved configs are then ignored. */
-export const CONFIG_VERSION = 9
+export const CONFIG_VERSION = 10
 
 /**
  * GURUVAYOOR SRI KRISHNA TEMPLE WEDDING THEME — authentic Guruvayoor temple imagery,
@@ -107,9 +107,9 @@ export const defaultConfig: SiteConfig = {
     justMarried: 'Blessed at Guruvayoor',
   },
   families: {
-    eyebrow: 'The bride & groom',
-    title: 'Meet the *couple*',
-    lede: 'Two families united in devotion and love before Lord Guruvayurappan.',
+    eyebrow: 'Blessed by Sree Guruvayurappan',
+    title: 'The Bride *& The Groom*',
+    lede: 'Two families united in devotion and love before the sacred Nilavilakku of Guruvayoor.',
   },
   gallery: {
     eyebrow: 'Sacred Moments',

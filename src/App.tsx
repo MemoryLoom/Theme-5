@@ -7,6 +7,7 @@ import { Landing } from './sections/Landing'
 import { Hero } from './sections/Hero'
 import { Invitation } from './sections/Invitation'
 import { Story } from './sections/Story'
+import { Families } from './sections/Families'
 import { DateCountdown } from './sections/DateCountdown'
 import { Gallery } from './sections/Gallery'
 import { Events } from './sections/Events'
@@ -75,6 +76,7 @@ export default function App() {
         <Hero opened={opened} />
         <Invitation />
         <Story />
+        <Families />
         <DateCountdown />
         <Events />
         <Gallery />

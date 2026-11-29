@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { id: 'top', label: 'Guruvayoor Sannidhi' },
   { id: 'invitation', label: 'Sacred Invitation' },
   { id: 'story', label: 'Our Story' },
+  { id: 'couple', label: 'Bride & Groom' },
   { id: 'date', label: 'Muhurtham Date' },
   { id: 'events', label: 'Temple Ceremonies' },
   { id: 'gallery', label: 'Temple Gallery' },
